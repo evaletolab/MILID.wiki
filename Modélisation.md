@@ -33,18 +33,36 @@
 |create|date|epoc|date de la première utilisation|
 |update|date|epoc|date de la dernière utilisation|
 |lessons[].id|string|1..256|identifiant de la lesson|
-|lessons[].position|number|1..N|position|
+|lessons[].state|enum|todo,doing,done|état de la lesson|
+|lessons[].activity|enum|todo,doing,done|état de l'activité|
 |lessons[].module|string|1..256|identifiant du module|
 |lessons[].update|date|epoc|dernier événement|
 
-* l'état de l'utilisateur est conserver uniquement dans le device  
+* l'état de l'utilisateur est conservé uniquement dans l'appareil  
 
 # event
 |champ|type|périmètre|help|
 |--|--|--|--|
 |id|string|1..256|identifiant unique|
-|name|string|1..256|nom de l'événement|
-|...|...|1..256|...|
+|module|string|1..256|nom du module|
+|lesson|string|1..256|nom de la leçon|
+|activity|boolean|true,false|activité effectuée|
+|state|enum|todo,doing,done|état de la leçon|
+|uid|string|1..256|identifiant de l'appareil|
+|username|string|1..256|pseudo de l'utilisateur|
+
+
+Définition des objectifs à mesurer pour chaque utilisateur,
+1. Une lesson peut être : `todo`, `doing` ou `done`,
+2. On peut refaire une lesson terminée, (comment gérer ce cas?)
+3. L'activité d'une lesson peut être: `todo` ou `done`
+
+Un événement à les formats suivants: 
+* `<module>.<lesson>.<activity>(state, uid, date)`
+* `<module>.<lesson>(state, uid, date)`
+
+Le but est de pouvoir produire un entonnoir pour mettre en lumière l'usage 
+
 
 # config
 |champ|type|périmètre|help|
