@@ -2,31 +2,36 @@
 * route : `/`
 * state : anonymous
 * data : config.json, <hash>.json (faut voir, peut être pour l'admin)
+* transition : ...
 
 
 # Home
 * route : `/home`
 * state : identified
 * data : modules.json, localState(user)
+* transition : ...
 
 # Module
 * route : `/home/:module`
 * state : identified
 * data : modules.json, localState(user)
+* transition : ...
 
 # Leçon
 * route : `/home/:module/:lesson`
 * state : identified
 * data : modules.json, localState(user)
+* transition : ...
 
 # activité
 * route : `/home/:module/:lesson/:activity`
 * state : identified
 * data : modules.json, localState(user)
+* transition : ...
 
 # admin
 * route : `/dashboard`
 * state : identified
 * data : thirdpartyService(events)
-
+* transition : none
 
