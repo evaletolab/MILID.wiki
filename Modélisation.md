@@ -37,6 +37,7 @@
 |lessons[].module|string|1..256|identifiant du module|
 |lessons[].update|date|epoc|dernier événement|
 
+* l'état de l'utilisateur est conserver uniquement dans le device  
 
 # event
 |champ|type|périmètre|help|
