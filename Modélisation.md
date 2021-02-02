@@ -65,7 +65,7 @@ Définition des objectifs à mesurer pour chaque utilisateur,
 2. On peut refaire une leçon terminée, (comment gérer ce cas?)
 3. L'activité d'une leçon peut être: `todo` ou `done`
 
-Un événement à les formats suivants: 
+Un événement à le format suivant: 
 * `<module>.<lesson>(id, state, activity, uid, username, date)`
 
 Le but est de pouvoir produire un entonnoir pour mettre en lumière l'usage 
