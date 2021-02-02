@@ -21,6 +21,7 @@
 |id|string|5|identification unique de la lesson|
 |done|boolean|true,false|la leçon est terminée|
 |activity|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
+|cover|asset?|{}|image/illustration de couverture|
 |state[chart].data|obj|{}|infographie|
 |state[cours].data|obj|{}|cours à définir|
 |state[video].title|string||nom de la video|
