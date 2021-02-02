@@ -23,7 +23,7 @@
 * data : modules.json, localState(user)
 * transition : ...
 
-# activité
+# activité (pas certain)
 * route : `/home/:module/:lesson/:activity`
 * state : identified
 * data : modules.json, localState(user)
