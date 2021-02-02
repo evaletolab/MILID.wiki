@@ -1,5 +1,5 @@
 # Module
-> l'état produit par un fichier JSON  
+> produit par un fichier JSON  
 
 |champ|type|périmètre|help|
 |--|--|--|--|
@@ -11,7 +11,7 @@
 
 
 # Lesson
-> l'état produit par un fichier JSON  
+> produit par un fichier JSON  
 
 |champ|type|périmètre|help|
 |--|--|--|--|
@@ -30,7 +30,7 @@
 
 
 # user
-> l'état conservé dans l'appareil  
+> conservé dans l'appareil  
 
 |champ|type|périmètre|help|
 |--|--|--|--|
@@ -47,7 +47,7 @@
 
 
 # event
-> l'état conservé dans un service tiers
+> conservé dans un service tiers
 
 |champ|type|périmètre|help|
 |--|--|--|--|
@@ -72,7 +72,7 @@ Le but est de pouvoir produire un entonnoir pour mettre en lumière l'usage
 
 
 # config
-> l'état produit par un fichier JSON  
+> produit par un fichier JSON  
 
 |champ|type|périmètre|help|
 |--|--|--|--|
