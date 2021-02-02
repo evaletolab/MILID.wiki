@@ -1,7 +1,7 @@
 # Landing & Welcome
 * route : `/`
 * state : anonymous
-* data : config.json, <hash>.json (faut voir, peut être pour l'admin)
+* data : config.json, {hash}.json (faut voir, peut être pour l'admin)
 * transition : ...
 
 
