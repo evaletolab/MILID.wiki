@@ -28,7 +28,7 @@
 # user
 |champ|type|périmètre|help|
 |--|--|--|--|
-|id|string|1..256|identifiant unique|
+|id|string|1..256|identifiant unique associé au device de l'utilisateur|
 |name|string|1..256|pseudonyme de l'utilisateur|
 |create|date|epoc|date de la première utilisation|
 |update|date|epoc|date de la dernière utilisation|
