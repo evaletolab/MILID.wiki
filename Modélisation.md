@@ -1,5 +1,6 @@
 # Module
 > l'état produit par un fichier JSON  
+
 |champ|type|périmètre|help|
 |--|--|--|--|
 |titre|string|1..256|description courte du module|
@@ -11,6 +12,7 @@
 
 # Lesson
 > l'état produit par un fichier JSON  
+
 |champ|type|périmètre|help|
 |--|--|--|--|
 |titre|string|1..256|description courte du module|
@@ -29,6 +31,7 @@
 
 # user
 > l'état conservé dans l'appareil  
+
 |champ|type|périmètre|help|
 |--|--|--|--|
 |id|string|1..256|identifiant unique associé au device de l'utilisateur|
@@ -45,6 +48,7 @@
 
 # event
 > l'état conservé dans un service tiers
+
 |champ|type|périmètre|help|
 |--|--|--|--|
 |id|string|1..256|identifiant unique|
@@ -71,6 +75,7 @@ Le but est de pouvoir produire un entonnoir pour mettre en lumière l'usage
 
 # config
 > l'état produit par un fichier JSON  
+
 |champ|type|périmètre|help|
 |--|--|--|--|
 |admin[]|string[]|1..N|liste des admins pour afficher des fonction supplémentaires|
