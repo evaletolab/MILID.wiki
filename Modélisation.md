@@ -51,7 +51,6 @@
 
 |champ|type|périmètre|help|
 |--|--|--|--|
-|id|string|1..256|identifiant unique|
 |update|date|epoc|timestamp de l'événement|
 |module|string|1..256|nom du module|
 |lesson|string|1..256|nom de la leçon|
@@ -67,8 +66,7 @@ Définition des objectifs à mesurer pour chaque utilisateur,
 3. L'activité d'une leçon peut être: `todo` ou `done`
 
 Un événement à les formats suivants: 
-* `<module>.<lesson>.<activity>(state, uid, date)`
-* `<module>.<lesson>(state, uid, date)`
+* `<module>.<lesson>(id, state, activity, uid, username, date)`
 
 Le but est de pouvoir produire un entonnoir pour mettre en lumière l'usage 
 
