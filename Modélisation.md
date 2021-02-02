@@ -44,6 +44,7 @@
 |champ|type|périmètre|help|
 |--|--|--|--|
 |id|string|1..256|identifiant unique|
+|update|date|epoc|timestamp de l'événement|
 |module|string|1..256|nom du module|
 |lesson|string|1..256|nom de la leçon|
 |activity|boolean|true,false|activité effectuée|
