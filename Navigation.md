@@ -32,6 +32,6 @@
 # admin
 * route : `/dashboard`
 * state : identified
-* data : thirdpartyService(events)
+* data : localState(user), thirdpartyService(events)
 * transition : none
 
