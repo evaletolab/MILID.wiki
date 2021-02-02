@@ -14,7 +14,7 @@
 |titre|string|1..256|description courte du module|
 |description|string|1..256|description courte du module|
 |id|string|5|identification unique de la lesson|
-|done|boolean|true,false,undefined|la lesson est terminée|
+|done|boolean|true,false|la lesson est terminée|
 |activity|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
 |state[chart].data|obj|{}|infographie|
 |state[cours].data|obj|{}|cours à définir|
