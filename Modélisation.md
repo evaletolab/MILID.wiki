@@ -14,7 +14,7 @@
 |titre|string|1..256|description courte du module|
 |description|string|1..256|description courte du module|
 |id|string|5|identification unique de la lesson|
-|done|boolean|true,false|la lesson est terminée|
+|done|boolean|true,false|la leçon est terminée|
 |activity|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
 |state[chart].data|obj|{}|infographie|
 |state[cours].data|obj|{}|cours à définir|
@@ -33,7 +33,7 @@
 |create|date|epoc|date de la première utilisation|
 |update|date|epoc|date de la dernière utilisation|
 |lessons[].id|string|1..256|identifiant de la lesson|
-|lessons[].state|enum|todo,doing,done|état de la lesson|
+|lessons[].state|enum|todo,doing,done|état de la leçon|
 |lessons[].activity|enum|todo,doing,done|état de l'activité|
 |lessons[].module|string|1..256|identifiant du module|
 |lessons[].update|date|epoc|dernier événement|
@@ -54,9 +54,9 @@
 
 
 Définition des objectifs à mesurer pour chaque utilisateur,
-1. Une lesson peut être : `todo`, `doing` ou `done`,
-2. On peut refaire une lesson terminée, (comment gérer ce cas?)
-3. L'activité d'une lesson peut être: `todo` ou `done`
+1. Une leçon peut être : `todo`, `doing` ou `done`,
+2. On peut refaire une leçon terminée, (comment gérer ce cas?)
+3. L'activité d'une leçon peut être: `todo` ou `done`
 
 Un événement à les formats suivants: 
 * `<module>.<lesson>.<activity>(state, uid, date)`
