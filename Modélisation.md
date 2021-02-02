@@ -16,12 +16,12 @@
 |id|string|5|identification unique de la lesson|
 |done|boolean|true,false,undefined|la lesson est terminée|
 |activity|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
-|state[chart].data|obj|{}|détails de l'infographie|
-|state[cours].data|obj|{}|détails du cours à définir|
-|state[video].title|string|nom de la video|
-|state[video].url|string|url de la video|
-|state[audio].title|string|nom du podcast|
-|state[audio].url|string|url du podcast|
+|state[chart].data|obj|{}|infographie|
+|state[cours].data|obj|{}|cours à définir|
+|state[video].title|string||nom de la video|
+|state[video].url|string||url de la video|
+|state[audio].title|string||nom du podcast|
+|state[audio].url|string||url du podcast|
 
 
 
