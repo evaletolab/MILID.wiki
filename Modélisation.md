@@ -8,6 +8,7 @@
 |lessons[]|array|0..N|détails des leçons|
 |admin|string|1..256|id ou mail du responsable|
 |active|boolean|true,false|le module est publié|
+|colorpallette|enum|pink, cyan, ...|réf palette de couleur|
 
 
 # Lesson
