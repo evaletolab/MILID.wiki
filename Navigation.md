@@ -24,3 +24,8 @@
 * data : localState(user), thirdpartyService(events)
 * transition : none
 
+# About
+* route : `/about`
+* state : anonymous
+* data : config.json
+* transition : ...
