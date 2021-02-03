@@ -8,7 +8,7 @@
 |id|string|5|identification unique du module|
 |lessons[]|array|0..N|détails des leçons|
 |admin|string|1..256|id ou mail du responsable|
-|active|boolean|true,false|le module est publié|
+|published|boolean|true,false|le module est publié|
 |colorpallette|enum|pink, cyan, ...|réf palette de couleur|
 
 
@@ -17,12 +17,13 @@
 
 |champ|type|périmètre|help|
 |--|--|--|--|
-|titre|string|1..256|description courte du module|
+|titre|string|1..256|titre de la leçon|
 |description|string|1..256|description courte du module|
 |id|string|5|identification unique de la lesson|
-|done|boolean|true,false|la leçon est terminée|
+|completed|boolean|true,false|la leçon est terminée|
 |activity|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
-|cover|asset?|{}|image/illustration de couverture|
+|cover.value|asset|url|image/illustration de couverture|
+|cover.type|asset|string|image/illustration de couverture|
 |state[chart].data|obj|{}|infographie|
 |state[cours].data|obj|{}|cours à définir|
 |state[video].title|string||nom de la video|
