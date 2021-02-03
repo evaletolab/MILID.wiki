@@ -58,19 +58,18 @@
 |update|date|epoc|timestamp de l'événement|
 |module|string|1..256|nom du module|
 |lesson|string|1..256|nom de la leçon|
-|activity|boolean|true,false|activité effectuée|
-|state|enum|todo,doing,done|état de la leçon|
+|state|enum|todo,done|état de la leçon|
 |uid|string|1..256|identifiant de l'appareil|
 |username|string|1..256|pseudo de l'utilisateur|
 
 
 Définition des objectifs à mesurer pour chaque utilisateur,
-1. Une leçon peut être : `todo`, `doing` ou `done`,
+1. Une leçon peut être : `todo` ou `done`,
 2. On peut refaire une leçon terminée, (comment gérer ce cas?)
-3. L'activité d'une leçon peut être: `todo` ou `done`
+3. L'activité d'une leçon peut être: `todo` ou `done` 
 
 Un événement à le format suivant: 
-* `<module>.<lesson>(id, state, activity, uid, username, date)`
+* <event>(module, lesson, state, uid, username, date)`
 
 Le but est de pouvoir produire un entonnoir pour mettre en lumière l'usage 
 
