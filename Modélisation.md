@@ -3,7 +3,8 @@
 
 |champ|type|périmètre|help|
 |--|--|--|--|
-|titre|string|1..256|description courte du module|
+|title|string|1..256|titre du module|
+|description|string|1..256|description courte|
 |id|string|5|identification unique du module|
 |lessons[]|array|0..N|détails des leçons|
 |admin|string|1..256|id ou mail du responsable|
