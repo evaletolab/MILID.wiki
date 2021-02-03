@@ -11,7 +11,7 @@
 * data : modules.json, localState(user)
 * transition : ...
 
-# Module
+# Module (pas de page module :warning: )
 * route : `/home/:module`
 * state : identified
 * data : modules.json, localState(user)
