@@ -21,7 +21,7 @@
 |description|string|1..256|description courte du module|
 |id|string|5|identification unique de la lesson|
 |completed|boolean|true,false|la leçon est terminée|
-|activity|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
+|type|enum||chart(infographie), lesson(cours), audio(podcast), vidéo|type de lesson|
 |cover.value?|asset|url|image/illustration de couverture|
 |cover.type?|asset|string|image/illustration de couverture|
 |state[chart].data|obj|{}|infographie|
