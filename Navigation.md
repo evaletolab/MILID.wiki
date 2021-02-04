@@ -12,7 +12,7 @@
 * transition : ...
 
 # Leçon
-* route : `/home/:module/:lesson`
+* route : `/home/module/:module_id/lesson/:lesson_id`
 * state : identified
 * data : modules.json, localState(user)
 * transition : ...
